@@ -181,4 +181,16 @@
 
 ### 👍 파일 분리 및 정리
 
-- 작성중
+- 
+
+### 👍 스타일시트 컨벤션
+
+- 스타일시트에 작성되는 스타일 객체는, mixedCase로 작성한다.
+  ```javascript
+  titleContainer: {
+    height: 60,
+  },
+  titleText: {
+    fontSize: 18,
+  },
+  ```
